@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffdde1;
+    background-image: linear-gradient(to right, #ee9ca7, #ffdde1);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    text-align: center;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+}
+
+h1 {
+    font-family: 'Indie Flower', cursive;
+    color: #d32f2f;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #e57373;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+    height: 100px; /* Fixed height to prevent layout shifts */
+    position: relative;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    /* This makes the movement smooth */
+    transition: all 0.3s ease;
+}
+
+#yes-btn {
+background-color: #4CAF50;
+color: white;
+box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+z-index: 10;
+}
+
+#no-btn {
+background-color: #f44336;
+color: white;
+box-shadow: 0 4px 15px rgba(244, 67, 54, 0.3);
+}
+
+/* Success Screen Styles */
+.hidden {
+    display: none;
+}
+
+.cat-img {
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+#success-section h1 {
+font-size: 4rem;
+animation: popIn 0.5s ease;
+}
+
+@keyframes popIn {
+    0% { transform: scale(0); }
+    80% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
